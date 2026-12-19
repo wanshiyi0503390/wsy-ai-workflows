@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WSY · 竞品监控采集</title><link rel="stylesheet" href="collector.css"><link rel="stylesheet" href="update-0513.css">
+<main>
+ <header><div><p class="eyebrow">WSY / Garden Carts · 0.5.36</p><h1>竞品监控采集</h1></div>
+  <div class="actions sync-actions"><button id="openDashboard" class="secondary" type="button">打开竞品看板</button>
+  <button class="secondary wsy-data-btn" data-wsy-data type="button">数据管理</button>
+  <button id="runBatch" type="button">MCP 同步</button></div>
+ </header>
+ <section class="status" aria-label="采集进度">
+  <div><b>BS 榜单</b><p id="boardStatus" role="status">等待首次同步</p></div>
+  <div id="mcpStatusRow"><b>MCP 日销</b><div id="salesStatus" role="status">等待首次同步</div><button id="openMcpSettings" type="button" class="secondary" hidden>配置密钥</button></div>
+  <p id="syncNote" role="status"></p>
+ </section>
+ <section class="log-section"><div class="section-head"><h2>采集记录</h2><label>查看月份 <input id="logMonth" type="month"></label></div><div id="logList"></div></section>
+ <section class="supplement-section">
+  <div class="section-head"><div><h2>待补录</h2><p id="missingSummary"></p></div>
+   <div class="actions supplement-controls"><label for="obsTime" class="time-field"><span>观察时间（北京）</span><input id="obsTime" type="datetime-local" step="60"></label>
+    <button id="pickFolder" class="secondary" type="button">上传 BS 文件夹</button><button id="pickImages" class="secondary" type="button">上传 BS 图片</button></div>
+  </div>
+  <input id="folderInput" type="file" webkitdirectory multiple hidden><input id="imageInput" type="file" accept="image/png,image/jpeg,image/webp,.htm,.html" multiple hidden>
+  <details id="rankDetail" hidden><summary>榜单位置明细</summary><p id="rankGaps"></p></details>
+  <p id="outsideBoardNote" hidden></p>
+  <div id="missingRows"></div>
+  <p id="importStatus" role="status"></p>
+  <div id="importPreview" hidden><h3>核对补录</h3><div id="importRows"></div><button id="confirmImport" type="button">保存已确认</button> <button id="clearImport" class="secondary" type="button">清除预览</button></div>
+ </section>
+ <section class="supplement-section"><div class="section-head"><h2>活动核查</h2></div><div class="wsy-review-list" id="activityReviews"></div></section>
+ <dialog id="referenceDialog" aria-labelledby="referenceTitle">
+  <div class="section-head"><h3 id="referenceTitle"></h3><button id="closeReference" type="button" class="secondary">关闭</button></div>
+  <img id="referenceImage" alt="上传截图中的商品区域">
+ </dialog>
+ <dialog id="mcpDialog" aria-label="Sorftime MCP 设置"><form id="mcpSettings">
+  <label for="mcpKey">Sorftime MCP 密钥</label><div class="actions"><input type="password" id="mcpKey" autocomplete="off" required> <button type="submit">保存密钥</button></div>
+  <p>在 <a href="https://www.sorftime.com/zh-CN/mcp" target="_blank" rel="noopener noreferrer">Sorftime MCP 控制台</a>找到「Account-SK」，复制后粘贴到上方。</p>
+  <p id="mcpStatus" role="status"></p><button id="closeMcpSettings" type="button" class="secondary">关闭</button></form></dialog>
+</main>
+<script src="list.js"></script><script src="dashboard-script-1.js"></script><script src="own-products.js"></script><script src="collector-state.js"></script>
+<script src="ocr/tesseract.min.js"></script><script src="board-import.js"></script><script src="monitoring-model.js"></script><script src="monitor-controls.js"></script>
+<script src="archive-db.js"></script><script src="archive-panel.js"></script><script src="collector-review.js"></script>
+</html>

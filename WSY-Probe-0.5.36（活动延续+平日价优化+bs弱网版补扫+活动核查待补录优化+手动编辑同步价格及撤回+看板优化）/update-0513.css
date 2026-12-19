@@ -1,0 +1,321 @@
+/* 0.5.19 终版样式：7 列黄金匀称销售表、活动色彩分离、半透明穿透浮窗、采集页单行排版、管理竞品分类、紧凑白卡编辑面板 */
+:root{
+ --page:#f8f6fb;
+ --campaign-prime-bg:#eaf4ff;--campaign-prime-line:#7fb4ee;--campaign-prime-ink:#1f66b5;
+ --campaign-markdown-bg:#fff1e3;--campaign-markdown-line:#df9851;--campaign-markdown-ink:#9c5018;
+}
+body{background:#f8f6fb}
+:is(.pill,.tip-pill,.i-tag).prime,.insight-card .i-tag.prime{
+ background:#eaf4ff!important;color:#1f66b5!important;border-color:#c6e0fc!important
+}
+.actline[data-campaign-tone=prime] b{color:#1f66b5!important}
+:is(.pill,.tip-pill,.i-tag).markdown,.insight-card .i-tag.markdown{
+ background:#fff1e3!important;color:#9c5018!important;border-color:#f3d2b0!important
+}
+.actline[data-campaign-tone=markdown] b{color:#9c5018!important}
+
+/* 提醒圆点：文件夹权限失效或待恢复历史时提示 */
+[data-wsy-data].has-alert::after,#settingsToggle.has-alert::after{
+ content:'';position:absolute;top:4px;right:4px;width:7px;height:7px;border-radius:50%;
+ background:#e6862a;box-shadow:0 0 0 2px #fff;pointer-events:none
+}
+
+/* 采集页：活动核查单行紧凑排版，与采集记录/待补录行高一致 */
+.wsy-review-list{display:grid;gap:0;margin-top:4px}
+.wsy-review-row{
+ display:grid;grid-template-columns:minmax(185px,215px) minmax(0,1fr);
+ align-items:center;gap:10px;padding:3px 0;min-height:30px;border-top:1px solid var(--line,#e9deed);line-height:1.35
+}
+.wsy-review-row:first-child{margin-top:2px}
+.wsy-review-row .row-head{display:flex;align-items:center;justify-content:flex-start}
+.wsy-review-row .title{font-size:12.5px;font-weight:650;overflow-wrap:anywhere}
+.wsy-review-body{display:grid;gap:5px;min-width:0}
+.wsy-review-inline{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:nowrap}
+.wsy-review-text{font-size:12.5px;color:#352741;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wsy-review-actions{display:flex;align-items:center;gap:6px;flex-wrap:nowrap;flex-shrink:0}
+.wsy-review-actions[hidden],.wsy-review-inline-form[hidden],.wsy-review-msg:empty{display:none!important}
+.wsy-review-actions button,.wsy-review-inline-form button{
+ padding:1px 8px;font-size:11.5px;height:22px;white-space:nowrap;border-radius:7px
+}
+.wsy-review-inline-form{
+ display:flex;align-items:center;gap:5px;flex-wrap:nowrap;flex-shrink:0;margin:0
+}
+.wsy-review-inline-form select{height:22px;padding:1px 6px;font-size:12px;width:auto;min-width:72px}
+.wsy-review-inline-form input[type=number]{height:22px;padding:1px 6px;font-size:12px;width:68px}
+.wsy-saved-pill{
+ display:inline-flex;align-items:center;padding:0 7px;height:20px;border-radius:999px;
+ background:#eaf6f0;color:#1e7a58;font-size:11.5px;font-weight:650;white-space:nowrap
+}
+.wsy-review-msg{font-size:11.5px;color:#b24e7c}
+
+/* 统一数据管理弹窗与历史 BS 榜单 */
+.wsy-data-dialog{width:min(44rem,calc(100% - 2rem));padding:18px 20px;border:1px solid #dbcee7;border-radius:16px;color:#302040;background:#fff;box-shadow:0 16px 48px #2c193f29}
+.wsy-data-dialog::backdrop{background:#2e193b55}
+.wsy-data-dialog header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wsy-data-dialog h2{margin:0;font-size:17px}
+.wsy-data-dialog p{line-height:1.55;font-size:12.5px;color:#62566e;margin:8px 0}
+.wsy-data-actions{display:flex;gap:7px;flex-wrap:wrap}
+.wsy-data-dialog button{
+ font:inherit;font-size:12.5px;cursor:pointer;border:1px solid #ddd0e9;border-radius:8px;
+ background:#f8f2fc;color:#54326b;padding:5px 11px
+}
+.wsy-data-dialog button:hover:not(:disabled){background:#efe2f7}
+.wsy-data-setting{margin-top:10px;padding-top:10px;border-top:1px solid #efe7f5;font-size:12.5px;color:#4a3c58}
+.wsy-data-setting label{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.wsy-data-setting select{padding:4px 8px;border:1px solid #dcd0e0;border-radius:7px;font-size:12.5px;background:#fff;color:#302040}
+.wsy-board-history{margin-top:12px;padding-top:10px;border-top:1px solid #efe7f5}
+.wsy-board-history>summary{font-size:13.5px;font-weight:650;cursor:pointer;color:#422c55}
+.wsy-history-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:8px 0}
+.wsy-history-toolbar label{font-size:12px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.wsy-history-toolbar input[type=date]{padding:3px 7px;border:1px solid #dcd0e0;border-radius:7px;font-size:12px}
+.wsy-history-pills{display:flex;gap:5px;flex-wrap:wrap}
+.wsy-date-pill{padding:3px 8px!important;font-size:11.5px!important;border-radius:999px!important}
+.wsy-date-pill.is-active{background:#713d97!important;color:#fff!important;border-color:#713d97!important}
+.wsy-board-history table{width:100%;border-collapse:collapse;font-size:12px}
+.wsy-board-history td,.wsy-board-history th{border-bottom:1px solid #ece5f2;padding:5px 6px;text-align:left}
+.wsy-board-history th{background:#faf7fd;position:sticky;top:0}
+.wsy-board-history .wsy-history-scroll{max-height:20rem;overflow:auto;border:1px solid #ece5f2;border-radius:9px;margin-top:6px}
+
+/* 看板右上角「设置」下拉菜单 */
+.wsy-settings-wrap{position:relative}
+.wsy-settings-btn{
+ position:relative;display:inline-flex;align-items:center;gap:5px;
+ padding:6px 12px;font-size:12px;border-radius:8px;background:#efe7f8;color:#683d8f;font-weight:700
+}
+.wsy-settings-btn::after{
+ content:'';width:5px;height:5px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;
+ transform:rotate(45deg) translateY(-1px)
+}
+.wsy-settings-menu{
+ position:absolute;top:calc(100% + 6px);right:0;z-index:40;min-width:128px;
+ background:#fff;border:1px solid #e3d7ee;border-radius:11px;padding:5px;
+ box-shadow:0 10px 26px #321b4722;display:grid;gap:3px
+}
+.wsy-settings-menu[hidden]{display:none!important}
+.wsy-settings-menu button{
+ position:relative;text-align:left;border:0;background:transparent;color:#382a47;
+ padding:7px 11px;border-radius:7px;font-size:12px;font-weight:600;white-space:nowrap
+}
+.wsy-settings-menu button:hover{background:#f5effb;color:#6a3a91}
+
+/* 看板容量/竞品下拉：单列顺滑列表 + 柔和分组标题 */
+.product-search-panel{
+ width:min(248px,82vw)!important;padding:7px!important;border-radius:11px!important;
+ background:rgba(255,255,255,.96)!important;backdrop-filter:blur(10px)!important
+}
+.product-search-results{
+ display:block!important;max-height:min(340px,58vh)!important;overflow-y:auto!important;padding:4px 0 0!important
+}
+.product-search-section,.product-search-unclassified{display:block!important;margin-top:4px}
+.product-search-group{
+ display:block!important;border-right:0!important;margin:6px 0 3px!important;padding:4px 8px!important;
+ background:#f5f0fa!important;color:#6b4d88!important;border-radius:5px!important;font-size:10.5px!important;font-weight:700!important
+}
+.product-search-section:first-child .product-search-group{margin-top:2px!important}
+.product-search-list{
+ display:grid!important;gap:1px!important;max-height:none!important;overflow:visible!important;padding:0!important
+}
+.product-search-results button{padding:5px 22px 5px 9px!important;font-size:11.5px!important;border-radius:6px!important}
+.product-search-results button[aria-pressed='true']{background:#f4ecfc!important}
+.product-search-results button[aria-pressed='true']::after{top:5px!important;right:7px!important}
+
+/* 趋势浮窗：高通透半透明 + 纯鼠标穿透（左右移动绝不卡顿） */
+.chart-tip,#mainTip.wsy-editable-tip,.wsy-editable-tip{
+ pointer-events:none!important
+}
+.chart-tip{
+ padding:8px 10px 7px!important;
+ background:rgba(255,255,255,.58)!important;
+ backdrop-filter:blur(3px)!important;
+ -webkit-backdrop-filter:blur(3px)!important;
+ border-color:#e4d9ee!important;
+ box-shadow:0 6px 18px #3f285418!important
+}
+.chart-tip .tip-date,.chart-tip .tip-row b{color:#1f192b!important}
+.chart-tip .tip-row{padding:3px 0!important}
+#mainChart .hover-target{cursor:pointer!important}
+
+/* 销售明细表：7 列黄金匀称版（趋势列固定 136px 贴合小图 + 左侧价格/状态宽敞匀称 + 独立第 7 列「操作」） */
+.table-header,.table-row{
+ grid-template-columns:minmax(215px,1.32fr) minmax(195px,1.24fr) minmax(145px,.92fr) minmax(105px,.72fr) minmax(105px,.72fr) 136px 72px!important
+}
+.table-header .cell,.table-row .cell{padding-left:10px!important;padding-right:10px!important}
+.table-header .cell:nth-child(3),.table-row .cell:nth-child(3){padding-left:10px!important}
+.table-header .cell:nth-child(6),.table-row .cell:nth-child(6){text-align:left!important;justify-content:flex-start!important}
+.table-row .cell:nth-child(6) .spark-btn{width:112px;justify-items:start}
+.wsy-action-head,.wsy-action-cell{
+ display:flex!important;align-items:center;justify-content:center;text-align:center!important;
+ padding-left:6px!important;padding-right:10px!important
+}
+.wsy-edit-trigger{
+ flex:0 0 auto;white-space:nowrap;font:inherit;font-size:11.5px;font-weight:600;
+ padding:3px 10px;border:1px solid #e1d4ec;border-radius:7px;background:#f9f5fc;color:#5f397a;cursor:pointer
+}
+.wsy-edit-trigger:hover{background:#efe3f8}
+.wsy-edit-layout .chart-svg .hover-target{cursor:pointer!important}
+
+/* 右侧单栏纯白紧凑编辑面板 */
+.wsy-edit-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:14px;align-items:start;max-width:1540px;margin:0 auto}
+.wsy-edit-layout .shell{max-width:none;margin:22px 0 0;padding-right:0}
+.wsy-edit-panels{position:sticky;top:14px;margin-top:22px;padding-right:18px}
+.wsy-edit-panels[hidden]{display:none!important}
+.wsy-edit-panel{
+ background:#fff;border:1px solid #e6dcf0;border-radius:15px;box-shadow:0 8px 24px #3c275214;overflow:hidden
+}
+.wsy-edit-panel header{
+ display:flex;align-items:flex-start;justify-content:space-between;gap:8px;
+ background:#faf7fd;border-bottom:1px solid #efe7f6;padding:8px 12px
+}
+.wsy-edit-heading{min-width:0}
+.wsy-edit-panel h3{margin:0;font-size:13.5px;font-weight:750;line-height:1.35;color:#2c2238}
+.wsy-edit-title-link{color:#5c3382;text-decoration:none}
+.wsy-edit-title-link:hover{text-decoration:underline}
+.wsy-edit-asin{font-size:10.5px;font-weight:500;color:#897f96}
+.wsy-edit-sub{margin:2px 0 0;font-size:11px;color:#786d85}
+.wsy-edit-close{
+ border:1px solid #e6daf0;background:#fff;color:#685a76;border-radius:7px;
+ width:24px;height:24px;padding:0;line-height:1;font-size:15px;flex:0 0 auto
+}
+.wsy-edit-panel form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:11px 12px 10px;margin:0}
+.wsy-edit-panel label{font-size:11px;font-weight:650;color:#645872;display:grid;gap:3px}
+.wsy-edit-panel input,.wsy-edit-panel select{
+ width:100%;height:28px;padding:3px 7px;border:1px solid #dfd3e9;border-radius:7px;
+ background:#fff;color:#2b2236;font-size:12px
+}
+.wsy-edit-panel .wide{grid-column:1 / -1}
+.wsy-ongoing-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.wsy-edit-panel .ongoing{display:flex;align-items:center;gap:6px;font-size:11.5px;color:#4a3d58}
+.wsy-edit-panel .ongoing input{width:auto;height:auto;accent-color:#74429c}
+.wsy-only-day-btn{
+ padding:1px 8px!important;height:22px!important;font-size:11px!important;font-weight:600;
+ border-radius:999px!important;border:1px solid #dccde9;background:#f8f4fc;color:#623984;white-space:nowrap
+}
+.wsy-only-day-btn:hover{background:#ede1f7}
+.wsy-edit-panel output{min-height:1.1em;font-size:11px;color:#684089;line-height:1.35}
+.wsy-edit-panel form>button{
+ height:30px;border-radius:8px;font-size:12px;font-weight:650;border:1px solid #dfd2eb;background:#f8f4fc;color:#5a3774
+}
+.wsy-edit-panel .wsy-edit-submit{background:#713d97;border-color:#713d97;color:#fff}
+.wsy-edit-panel .wsy-edit-submit:hover:not(:disabled){background:#613283}
+.wsy-edit-panel details{padding:0 12px 11px;font-size:11.5px;color:#5e526c}
+.wsy-edit-panel details summary{cursor:pointer;font-weight:650}
+.wsy-edit-panel details ol{margin:6px 0 0;padding-left:18px}
+.wsy-edit-panel details li{margin-top:4px;font-size:11px;line-height:1.4}
+.wsy-edit-panel details li button{
+ margin-left:4px;padding:1px 6px;font-size:10.5px;border-radius:5px;border:1px solid #dfd2eb;background:#faf6fd;color:#5f397a
+}
+.selected-photo:focus-visible{outline:2px solid #73449c}
+
+@media(max-width:1180px){
+ .wsy-edit-layout{grid-template-columns:1fr}
+ .wsy-edit-layout .shell{padding-right:30px}
+ .wsy-edit-panels{position:static;margin:0 30px 28px;padding-right:0}
+}
+@media(max-width:740px){
+ .wsy-review-row{grid-template-columns:1fr}
+ .wsy-edit-layout .shell{padding-right:18px}
+ .wsy-edit-panels{margin:0 18px 24px}
+}
+
+/* 管理竞品弹窗：分类标签页（含数量）与所属分类徽标 */
+.manage-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 8px}
+.manage-tabs .tab{padding:5px 11px;font-size:12px}
+.manage-tab-count{margin-left:4px;font-size:11px;opacity:.78;font-variant-numeric:tabular-nums}
+.manager .manage-list{margin-top:0}
+.manager .manage-row .manage-label{flex:1 1 auto;min-width:0}
+.manage-badges{display:inline-flex;align-items:center;gap:4px;flex:0 0 auto!important}
+.manager .manage-row .manage-badge{
+ flex:0 0 auto!important;padding:1px 6px;border-radius:999px;font-size:10.5px;line-height:1.4;
+ background:#f4eff9;color:#6c5680;white-space:nowrap
+}
+.manage-badge.is-own,.manager .manage-row .manage-badge.is-own{background:#ebe1f8;color:#6b3599;font-weight:650}
+.manage-empty{padding:18px 0;text-align:center;font-size:12px;color:#8a7f96}
+.manager{padding-bottom:15px}
+.manager .status-note{margin-top:6px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* 主图上方商品卡：宽屏保持单行，笔记本开编辑面板变窄时右侧 4 项指标自动分两行对齐，避免与品牌名重叠 */
+.selected-product-card{container-type:inline-size;row-gap:6px}
+.selected-identity{flex:0 0 auto;min-width:max-content}
+@container (max-width: 640px){
+ .selected-product-card{align-items:center}
+ .selected-values{display:grid;grid-template-columns:repeat(2,auto);gap:4px 14px;align-items:baseline;justify-content:end}
+}
+@container (max-width: 450px){
+ .selected-product-card{flex-wrap:wrap}
+ .selected-values{flex-basis:100%;justify-content:start}
+}
+
+/* 今日异动提醒：右侧列表动态填满卡片高度，上下留白对称一致（取消 390px 死高度造成的底部大块留白） */
+@media(min-width:1031px){
+ .insights-panel{height:0;min-height:100%;padding:18px 13px 18px!important}
+ .insights-list{flex:1 1 0;min-height:0;max-height:none!important}
+}
+.insight-card{min-height:76px;padding:11px 12px}
+
+:root{--campaign-markup-bg:#F2EFEC;--campaign-markup-line:#C4B6AB;--campaign-markup-ink:#706057}
+:is(.pill,.tip-pill,.i-tag).markup,.insight-card .i-tag.markup{background:#F2EFEC!important;color:#706057!important;border-color:#DCD4CD!important}
+.actline[data-campaign-tone=markup] b{color:#706057!important}
+#todayLog{font:inherit;color:inherit;border:1px solid #e7dcef;border-radius:14px;max-width:90vw;max-height:75vh}
+#todayLog article{display:flex;align-items:center;gap:14px;padding:8px;border-bottom:1px solid #eee;white-space:nowrap}
+#todayLog button{margin-left:auto;cursor:pointer}
+
+@media(min-width:1031px){
+ .insights-panel .insights-list{display:grid;grid-template-columns:minmax(0,1fr);grid-auto-rows:calc((100% - 28px)/5);row-gap:7px;align-content:start}
+ .insights-panel .insight-card{min-height:0;height:100%;box-sizing:border-box;padding-block:5px}
+ .table-panel .table-scroll{max-height:var(--ten-rows,496px)}
+ .table-selwrap.product-search .product-search-toggle{min-width:96px}
+}
+
+@media(min-width:960px){
+ #missingRows .manual-row .edit{display:flex;flex-wrap:nowrap;align-items:center;gap:8px}
+ #missingRows .manual-row .edit input[type=date]{width:126px}
+ #missingRows .manual-row .edit select{height:24px;border:1px solid #ddd2e8;border-radius:6px;font:inherit}
+ #missingRows .manual-row .edit [hidden],#activityReviews input[hidden]{display:none!important}
+}
+
+#wsy-detail-hint{position:fixed;z-index:10000;pointer-events:none;max-width:min(340px,92vw);padding:7px 10px;border:1px solid #e5dcef;border-radius:9px;background:#fff;color:#766a85;box-shadow:0 3px 14px #40245616;font-size:11px;line-height:1.65}
+#wsy-detail-hint>div:first-child{font-weight:600;color:#302144;font-size:12px}
+#wsy-detail-hint>div:nth-child(3):not(:last-child){padding-top:2px}
+
+#missingRows .manual-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:nowrap;gap:6px}
+#missingRows .row-head{display:flex;flex-direction:column;align-items:flex-start;gap:1px}
+:is(#missingRows,#activityReviews) .wsy-review-inline-form:not([hidden]){display:flex;align-items:center;justify-content:flex-end;gap:5px;margin-left:auto;flex-wrap:nowrap}
+:is(#missingRows,#activityReviews) .wsy-review-inline-form :is(button,select,input){height:26px!important;min-height:26px!important;box-sizing:border-box;font-size:12px!important;padding:0 6px!important;white-space:nowrap}
+:is(#missingRows,#activityReviews) .wsy-review-inline-form select{width:86px!important}
+:is(#missingRows,#activityReviews) .wsy-review-inline-form input[type=number]{width:75px!important}
+#activityReviews .wsy-review-inline-form input[type=date]{width:116px!important;min-width:116px!important}
+input[name=end]:disabled{background:#f7f6fa;color:#807989}
+.wsy-ongoing-row:has([name=syncPrices]){min-height:22px}
+
+#activityReviews .wsy-review-body{grid-template-columns:minmax(0,1fr)}
+#activityReviews .wsy-review-inline{min-width:0;max-width:100%}
+
+#activityReviews,#missingRows{container-type:inline-size}
+#activityReviews .wsy-review-row{grid-template-columns:minmax(0,clamp(100px,20cqi,215px)) minmax(0,1fr)}
+#activityReviews:has(form:not([hidden])) .wsy-review-row{grid-template-columns:minmax(0,clamp(95px,12cqi,125px)) minmax(0,1fr)}
+:is(#activityReviews,#missingRows) .row-head{min-width:0;overflow:hidden;flex-wrap:nowrap}
+:is(#activityReviews,#missingRows) :is(.row-head .title,.row-head .muted,.wsy-review-text,.wsy-review-msg){display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;max-width:100%}
+#missingRows .manual-row .row-head{flex-direction:row;align-items:center;gap:9px}
+#missingRows .manual-row .row-head .title{flex-shrink:0}
+#activityReviews .wsy-review-inline{flex-wrap:nowrap}
+#activityReviews .wsy-review-inline-form,#missingRows .wsy-review-inline-form{flex-shrink:0}
+#activityReviews .wsy-review-inline:has(.wsy-review-msg:not(:empty)) .wsy-review-text{display:none}
+#activityReviews .wsy-review-msg{order:-1}
+@container (max-width:680px){
+ #activityReviews .wsy-review-inline:has(form:not([hidden])) .wsy-review-text,#missingRows .row-head .muted{display:none}
+ #activityReviews:has(form:not([hidden])) .wsy-review-row{grid-template-columns:minmax(0,1fr) auto;gap:4px}
+ #activityReviews .wsy-review-inline:has(form:not([hidden])){gap:0}
+}
+@container (max-width:540px){
+ :is(#activityReviews,#missingRows) .wsy-review-inline-form:not([hidden]){gap:2px}
+ :is(#activityReviews,#missingRows) .wsy-review-inline-form :is(button,input,select){padding:0 2px!important;font-size:11px!important}
+ :is(#activityReviews,#missingRows) .wsy-review-inline-form select{min-width:0!important;width:63px!important}
+ :is(#activityReviews,#missingRows) .wsy-review-inline-form input[type=number]{width:54px!important;min-width:0!important}
+ #activityReviews .wsy-review-inline-form input[type=date]{min-width:98px!important;width:98px!important}
+}
+@container (max-width:390px){
+ #activityReviews .wsy-review-inline:has(form:not([hidden])),#missingRows .manual-row{overflow-x:auto}
+ #activityReviews:has(form:not([hidden])) .wsy-review-row{grid-template-columns:54px minmax(0,1fr)}
+}
+
+#wsy-detail-hint.metric-hint{width:max-content;max-width:calc(100vw - 16px);box-sizing:border-box;white-space:nowrap}
