@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>WSY 竞品监控 · 18款真实历史 · 活动前7日基准统一版</title><style>:root{--page:#f6f3fa;--ink:#292638;--muted:#888399;--purple:#9054cc;--teal:#169b8f;--orange:#e98938;--line:#e9e4ef;--rose:#bd497b;--green:#039c78;--up:#ed5b50;--low:#12a484}
+*{box-sizing:border-box}html{font-family:Inter,-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft Yahei',sans-serif}body{margin:0;background:var(--page);color:var(--ink);font-size:14px;-webkit-font-smoothing:antialiased}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #a46cdd;outline-offset:2px}a{color:inherit;text-decoration:none}
+.sitebar{height:57px;background:#fff;border-bottom:1px solid #f1edf5;display:flex;align-items:center;justify-content:space-between;padding:0 max(28px,calc((100vw - 1454px)/2 + 1px));white-space:nowrap}.brandarea,.metaarea{display:flex;align-items:center}.logo{font-family:Georgia,serif;font-style:italic;letter-spacing:-6px;font-size:36px;color:#8a53b4;margin-right:19px;line-height:1}.brand-name{font-size:17px;font-weight:760;color:#242232;letter-spacing:.2px}.head-div{height:24px;width:1px;background:#eee7f3;margin:0 23px}.sitepath{font-size:12px;color:#928ca1}.flag{margin-right:9px}.head-note{font-size:11px;color:#9d97aa;margin-right:15px}.config{border:0;border-radius:8px;background:#eee6f7;color:#8251a7;padding:7px 10px;font-weight:700;font-size:11px}.config:hover{background:#e6d9f5}
+.shell{max-width:1500px;margin:22px auto 0;padding:0 30px 36px}.overview{display:grid;grid-template-columns:minmax(0,1.92fr) minmax(385px,1fr);gap:19px;align-items:stretch}.panel{background:#fff;border:1px solid #eae5ef;border-radius:17px;min-width:0}.chart-panel{padding:22px 23px 17px;min-height:452px}.chart-top{display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid #ede9f2;padding-bottom:21px}.tabs{display:flex;gap:3px;align-items:center;padding:3px;background:#f7f4f9;border-radius:10px;flex-shrink:0}.tab{border:0;background:transparent;padding:6px 10px;border-radius:7px;font-size:11px;color:#807889;white-space:nowrap}.tab.is-active{color:#8551b1;background:#fff;box-shadow:0 1px 4px #755f7c16;font-weight:720}.chart-selects{display:flex;align-items:center;gap:9px}.small-select{position:relative;display:flex;align-items:center;flex-shrink:0;min-width:0}.small-select select{border:1px solid #eae4ef;background:#fff;border-radius:8px;color:#494253;min-height:32px;font-size:11px;padding:0 26px 0 10px;appearance:none;-webkit-appearance:none;cursor:pointer;max-width:225px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.small-select::after{content:'';position:absolute;right:11px;top:12px;width:6px;height:6px;border-right:1.3px solid #888197;border-bottom:1.3px solid #888197;transform:rotate(45deg);pointer-events:none}.date-select select{min-width:112px;padding-left:10px}.legend-row{display:flex;gap:28px;margin:18px 0 10px 5px;color:#80788f;font-size:12px}.chart-holder{height:299px;position:relative;min-width:0}.chart-svg{width:100%;height:100%;display:block;overflow:visible;cursor:default;user-select:none}.chart-svg text{font-family:inherit}.chart-svg .hover-target{cursor:default;fill:transparent}.chart-tip{display:none;position:absolute;width:161px;border:1px solid #e9e1ef;border-radius:12px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);box-shadow:0 7px 20px #4d32631c;padding:9px 10px;pointer-events:none;z-index:8;font-size:11.5px}.tip-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ede8f1;padding-bottom:6px;margin-bottom:5px;font-weight:740;font-size:12px}.tip-pill{padding:2px 5px;border-radius:4px;background:#fff0e3;color:#b96325;font-size:10px}.tip-row{display:flex;align-items:center;gap:7px;padding:4px 0;color:#817a90}.tip-row b{margin-left:auto;color:#242134;font-weight:720}.mini-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0}.tip-date{white-space:nowrap}
+.insights-panel{padding:18px 16px 14px;min-height:452px}.insights-head{display:flex;justify-content:space-between;align-items:center;margin:1px 3px 15px}.insights-head h2,.table-head h2{font-size:17px;font-weight:780;margin:0;letter-spacing:-.4px}.insights-date{font-size:11px;color:#8e879c}.insights-list{display:flex;flex-direction:column;gap:8px}.insight-card{border:1px solid #eae5ef;border-radius:14px;min-height:69px;padding:11px 12px;display:flex;align-items:center;gap:13px;position:relative;background:#fff;transition:border-color .18s,background .18s;cursor:default}.insight-card:hover{border-color:#d6badb;background:#fffafd}.i-img{width:56px;height:48px;display:grid;place-items:center;flex:0 0 56px;overflow:hidden}.i-img img{max-width:56px;max-height:48px;object-fit:contain}.i-txt{flex:1;min-width:0}.i-name{font-weight:740;font-size:12.6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-right:4px}.i-summary{color:#857e91;font-size:11.2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:7px}.i-tag{position:absolute;right:10px;top:10px;border-radius:6px;padding:4px 8px;font-size:10.5px;font-weight:650;line-height:1;white-space:nowrap}.deal{background:#ffefde;color:#aa5a22}.coupon{background:#fae8f0;color:#a83c76}.rise{background:#f2eafb;color:#8253b3}.status-low{background:#e6f6f0;color:#0d8f74}.insight-card .i-name{max-width:calc(100% - 124px)}.insight-card.no-tag .i-name{max-width:100%}
+.table-panel{margin-top:18px;padding:15px 19px 19px;min-height:415px}.table-head{display:flex;align-items:center;justify-content:space-between;padding:0 1px 13px}.count{color:#9c80b2;font-size:11px;font-weight:480;margin-left:10px}.table-note{font-size:11px;color:#9991a5}.table-scroll{max-height:348px;overflow:auto;border:1px solid #e9e4f0;border-radius:9px;scrollbar-width:thin;scrollbar-color:#dccfe9 #faf8fc}.table-grid{min-width:870px}.table-header,.table-row{display:grid;grid-template-columns:minmax(220px,1.55fr) minmax(165px,1.24fr) minmax(150px,1.12fr) minmax(92px,.68fr) minmax(98px,.72fr) minmax(138px,.84fr);align-items:center}.table-header{position:sticky;top:0;background:#f8f5fb;z-index:3;min-height:36px;border-bottom:1px solid #e9e4ef;font-size:11px;color:#716c7f;font-weight:680}.table-row{min-height:50px;border-bottom:1px solid #f0ecf4;background:#fff;transition:background .13s}.table-row:nth-child(even){background:#fcfbfe}.table-row:hover{background:#f9f5fd}.table-row .cell,.table-header .cell{padding:6px 13px;min-width:0}.numeric{text-align:center}.first-cell{display:flex;align-items:center;gap:11px;min-width:0}.thumb-btn{flex:0 0 47px;width:47px;height:38px;border:0;background:transparent;display:grid;place-items:center;border-radius:6px;padding:1px}.thumb-btn:hover{outline:1px solid #d3b0e5}.thumb-btn img{width:45px;height:36px;object-fit:contain}.thumb-empty{width:43px;height:31px;display:grid;place-items:center;background:#fbf9fd;border:1px dashed #ddd3e6;border-radius:5px;font-size:10px;color:#a298ae}.product-text{min-width:0}.product-label{font-size:12px;font-weight:710;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:205px}.asin-note{font-size:9.5px;color:#a7a0ae;letter-spacing:.1px;margin-top:3px}.primary-num{font-weight:720;font-size:12px}.muted{color:#aaa3b2}.small2{font-size:10.5px;color:#978d9e;margin-top:3px}.pill{border-radius:4px;font-size:10px;font-weight:700;padding:2px 5px;display:inline-block;vertical-align:1px;margin-right:5px}.pill.deal{background:#fff0e2;color:#bf6b27}.pill.coupon{background:#fae7f1;color:#b74783}.pill.prime{background:#e9f5ef;color:#348a67}.change{font-size:11px;margin-left:5px;white-space:nowrap}.change.good-price{color:#069f78}.change.good-up{color:#ef554e}.change.bad{color:#6a9f8b}.actline{font-size:11.4px;color:#393245;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.actdate{font-size:10.2px;color:#91899d;margin-top:3px}.spark-btn{border:0;background:transparent;padding:0;width:115px;height:31px;display:inline-grid;place-items:center;cursor:pointer}.spark-btn:hover{border-radius:4px;background:#f5effc;outline:1px solid #cfb6df}.spark-btn svg{width:113px;height:28px;overflow:visible}.spark-btn svg polyline{fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+#hover-card{display:none;position:fixed;z-index:30;min-width:238px;max-width:254px;background:rgba(255,255,255,.88);backdrop-filter:blur(13px);border:1px solid #dfd1e5;border-radius:13px;box-shadow:0 14px 32px #4e38542a;padding:12px 14px;pointer-events:none}.hover-head{display:flex;align-items:center;justify-content:space-between;font-weight:740;font-size:12px;padding-bottom:8px;border-bottom:1px solid #eae3ed}.hover-head .pill{font-size:10px}.hover-row{display:flex;align-items:center;gap:8px;font-size:11px;color:#928a9b;margin-top:9px}.hover-row strong{margin-left:auto;color:#292537;font-size:12px}.hover-row em{font-style:normal;font-size:11px;font-weight:740;min-width:30px;text-align:right}.hover-row em.good{color:#00a77c}.hover-row em.up{color:#e35a53}
+.floatbox{position:fixed;left:50%;top:44%;z-index:25;width:min(615px,92vw);background:rgba(255,255,255,.87);backdrop-filter:blur(18px);border:1px solid #d9cce6;border-radius:17px;box-shadow:0 14px 42px #382b4433;display:none;overflow:hidden}.floatbox.open{display:block}.float-head{height:47px;padding:11px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px;cursor:grab;border-bottom:1px solid #e7dfed;user-select:none}.float-head:active{cursor:grabbing}.float-head h3{font-size:13px;margin:0;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.float-close{border:0;background:transparent;font-size:21px;color:#777083;line-height:1;padding:3px 5px}.float-trend-body{padding:11px 15px 14px}.floatseries{display:flex;gap:15px;align-items:center;flex-wrap:wrap;font-size:11px;color:#6d6579;margin-bottom:8px}.floatseries label{white-space:nowrap;cursor:pointer;display:flex;align-items:center;gap:4px}.floatseries input{accent-color:#9b67d2;width:12px;height:12px;margin:0}.float-chart{height:216px;position:relative}.float-chart svg{height:100%;width:100%}.range-tabs{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:10px}.range-tabs button{font-size:11px;border:1px solid #eee6f1;background:#faf8fc;color:#8e819b;padding:4px 12px;border-radius:7px}.range-tabs button.sel{background:#efe3fa;color:#884bb9;font-weight:740}.floating-tip{width:151px}.manager-mask{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:#28202e60;z-index:50;padding:14px}.manager-mask.show{display:flex}.manager{width:min(610px,96vw);max-height:92vh;overflow-y:auto;border-radius:17px;background:#fff;padding:21px;box-shadow:0 18px 65px #14102044}.manager-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.manager-header h3{margin:0;font-size:17px}.manager-note{color:#8b8496;font-size:11px;line-height:1.7;margin-bottom:15px}.manage-form{display:grid;grid-template-columns:1.05fr 1.1fr 1fr;gap:9px}.manage-form input,.manage-form select{border:1px solid #e6ddeb;border-radius:8px;height:34px;padding:5px 9px;min-width:0;color:#40374e;font-size:11px}.manage-form .full{grid-column:1/-1}.manage-ops{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}.btn{border:1px solid #e6ddec;border-radius:8px;color:#7a5793;background:#f9f5fb;padding:7px 13px;font-size:11px}.btn.primary{background:#e9dcf5;font-weight:700;color:#6d3c99}.manage-status{font-size:11px;color:#43896c}.manage-list{max-height:228px;overflow-y:auto;margin-top:15px;border:1px solid #efe9f3;border-radius:9px}.manage-row{padding:7px 11px;display:flex;gap:8px;align-items:center;font-size:11px;border-bottom:1px solid #f2edf5}.manage-row span{flex:1}.manage-row small{color:#978ba3}.manage-row .danger{border:0;background:transparent;color:#b77a93;font-size:11px}.manage-row input{accent-color:#9a60ce}.status-note{font-size:10px;color:#a49eaf;margin-top:8px}.hidden-input{display:none}
+@media(max-width:1030px){.shell{padding:0 18px 30px}.overview{grid-template-columns:1fr}.chart-panel{min-height:420px}.insights-panel{min-height:unset}.insights-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.insight-card:last-child{grid-column:1/-1}.table-scroll{max-height:360px}}@media(max-width:620px){.sitebar{padding:0 15px}.head-note,.sitepath,.head-div{display:none}.shell{padding:0 9px 24px;margin-top:11px}.chart-panel{padding:11px;min-height:350px}.chart-top{align-items:flex-start;flex-direction:column;padding-bottom:12px}.legend-row{gap:10px;font-size:11px;margin:11px 0 0}.chart-holder{height:235px}.insights-panel{padding:12px}.insights-list{grid-template-columns:1fr}.table-panel{padding:12px 10px}.table-note{display:none}.manage-form{grid-template-columns:1fr 1fr}}
+
+/* Final-approved lavender UI refinements */
+:root {--deal:#8f59c7;--deal-bg:#f3ecfb;--sales-up:#d66b9e;--rank-up:#d78a3c}
+.sitebar .brandarea{gap:0}.brandarea .logo-img{width:67px;height:40px;object-fit:contain;margin-right:12px}.sitebar .sitepath{padding-left:22px;color:#8d879b}.sitebar .sitepath .flag{margin-right:7px}.sitebar .sitepath .place-label{margin-left:16px}.sitebar .metaarea{gap:0}
+.chart-selects{gap:9px}.small-select select{max-width:260px;border-color:#e5dfeb;background:#fff;box-shadow:none!important;padding-right:28px;outline:none;font-weight:500;font-size:11.5px;line-height:1.2}.small-select select:focus{outline:none;border-color:#cdb4df}.small-select:after{width:6px;height:6px;top:calc(50% - 4px);right:11px;transform:rotate(45deg)}.date-select select{min-width:100px;width:106px!important}.chart-panel .chart-top{gap:9px}
+.table-panel{padding:13px 19px 15px}.table-head{gap:8px;padding-bottom:10px}.table-titlebar{display:flex;align-items:center;gap:12px}.table-titlebar h2{white-space:nowrap}.table-filter{display:flex;align-items:center;gap:8px}.table-tabs{padding:2px;background:#f8f5fa}.table-tabs .tab{padding:5px 8px;font-size:10.5px}.table-select{height:29px;min-width:120px;max-width:180px;border:1px solid #eae3ef;border-radius:7px;color:#767088;background:#fff;font-size:10.5px;padding:0 23px 0 9px;appearance:none;outline:none}.table-selwrap{position:relative}.table-selwrap:after{content:'';position:absolute;right:11px;top:10px;transform:rotate(45deg);width:5px;height:5px;border-right:1px solid #8a8395;border-bottom:1px solid #8a8395;pointer-events:none}
+.table-scroll{max-height:364px}.table-header,.table-row{grid-template-columns:minmax(190px,1.43fr) minmax(150px,1.1fr) minmax(150px,1.1fr) minmax(100px,.77fr) minmax(100px,.75fr) minmax(130px,.82fr)}.table-row{min-height:45px}.table-row .cell,.table-header .cell{padding:4px 10px}.table-header{min-height:34px}.table-row.is-current{box-shadow:inset 3px 0 #bca1de}.table-header .sortbtn{font-size:11px;font-weight:700;color:#706a7e;display:flex;align-items:center;gap:6px;border:none;background:transparent;padding:0;cursor:pointer}.sortbtn .sort-arrow{font-size:10px;color:#b0a5bb;min-width:9px}.sortbtn.active{color:#7e48ac}.sortbtn.active .sort-arrow{color:#854fbd}.table-grid{min-width:900px}.product-text .asin-note{font-size:9px;opacity:.72}.product-label{font-size:11.5px}.thumb-btn{width:52px;height:37px}.thumb-btn img{max-width:48px;max-height:34px}.thumb-empty{font-size:10px}.actline{font-size:11.5px}.actline b{color:var(--deal)!important}.actdate{font-size:10px}.primary-num{font-size:12px}.change{font-size:10.5px}.change.good-up{color:var(--sales-up)}.change.rank-rise{color:var(--rank-up)}.change.rank-down{color:#8fa0a2}.change.same{color:#a3a0a9}.pill.deal{background:var(--deal-bg);color:var(--deal)}.pill.deal-pink{background:#fcebf4;color:#bb658e}.i-tag.deal{background:var(--deal-bg);color:var(--deal)}.i-tag.coupon{background:#fae7f1;color:#ba4e88}.i-tag.sales{background:#f9e8f1;color:#c55f93}.i-tag.rank{background:#fbf0e1;color:#ba7432}.i-tag.rise{background:#fcf0e4;color:#bd7942}.i-tag.prime{background:#e8f5f3;color:#159887}.hover-row .up{color:#d67aa0}.hover-row .rank{color:#d38a3b}.insight-card{cursor:pointer}.insight-card.selected{border-color:#bc9fd8;background:#fdfbff}.insight-card .link-mini{position:absolute;bottom:8px;right:12px;font-size:12px;color:#8d6ea6;opacity:0;line-height:1}.insight-card:hover .link-mini{opacity:1}#hover-card{pointer-events:auto;cursor:pointer}.hover-card-link{display:flex;justify-content:flex-end;font-size:10px;color:#835bb4;border-top:1px solid #eee5f0;padding-top:6px;margin-top:7px}
+.tip-pill{background:var(--deal-bg);color:var(--deal)}.tip-pill.coupon{background:#f9e8f2;color:#b65e92}.chart-holder{height:300px}.chart-tip{background:rgba(255,255,255,.86);backdrop-filter:blur(15px)}.floatbox{background:rgba(255,255,255,.83);backdrop-filter:blur(20px)}.float-head{cursor:grab}.float-head:active{cursor:grabbing}
+.manage-form{display:flex;align-items:center;gap:9px}.manage-form #newEntry{flex:1;min-width:0;height:38px;font-size:12px;padding:8px 10px}.manage-form .btn{height:38px;white-space:nowrap}.manager{width:min(615px,96vw)}.manager-note{margin-bottom:13px}.manager .manage-list{max-height:340px}.manager .manage-row{gap:12px;min-height:37px}.manager .manage-row .manage-label{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.manager .manage-row .manage-actions{display:flex;gap:7px;align-items:center}.manager .manage-row .manage-actions button{border:1px solid #e9e1f0;background:#fcfafd;border-radius:6px;font-size:11px;color:#8056a0;padding:4px 9px}.manager .manage-row .manage-actions button.danger{border-color:transparent;background:transparent;color:#b47b98}.manager .manager-status{font-size:10.5px;color:#748879;margin-top:8px}.manager .file-label{border:1px solid #e7dcec;background:#f9f6fc;color:#795a99;border-radius:8px;font-size:11px;padding:9px 12px;white-space:nowrap;cursor:pointer;line-height:18px}
+@media(max-width:1030px){.table-head{align-items:flex-start;flex-direction:column}.table-filter{max-width:100%;flex-wrap:wrap}.table-note{position:absolute;right:20px;margin-top:5px}.overview{grid-template-columns:1fr}.insights-list{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.table-filter .table-tabs{flex-wrap:wrap}.table-select{min-width:95px}.sitebar .sitepath{display:none}.chart-selects{width:100%;justify-content:flex-end}.small-select select{max-width:205px}.table-note{display:none}}
+
+:root{--deal:#8f59c7;--deal-bg:#f3ecfb}
+.pill.deal,.i-tag.deal,.tip-pill:not(.coupon){background:#f3ecfb;color:#8f59c7}
+/* Only changes the active Deal color; the approved lavender canvas and layout stay unchanged. */
+.insights-status-hint{padding:0 5px 8px;font-size:10.5px;color:#978d9f;letter-spacing:.05px}
+.insight-card.is-status{border-color:#eeebf2;background:rgba(255,255,255,.94)}
+.insight-card.is-status .i-summary{color:#97919f}
+.i-tag.ended{background:#f3eef7;color:#8b7998}
+.i-tag.neutral,.pill.neutral{background:#f4f3f6;color:#8d8895}
+.insight-card .link-mini{pointer-events:auto}
+/* Narrow WSY original brand, without station/category breadcrumb. */
+.sitebar{height:49px;padding-left:max(29px,calc((100vw - 1454px)/2 + 1px))}.brandarea{gap:0!important}.brandarea .logo-img{width:55px!important;height:31px!important;object-fit:contain;object-position:center;margin:0 9px 0 0!important}.brand-name{font-size:15px;font-weight:730;letter-spacing:0}.sitepath,.head-div,.head-note{display:none!important}.config{padding:6px 9px}
+.chart-selects{gap:9px!important}.chart-selects .small-select select{font-size:12px!important;max-width:320px!important;min-height:33px!important;padding:0 31px 0 10px!important;white-space:nowrap;text-overflow:clip!important}.chart-selects .small-select::after{right:12px;top:12px;width:6px;height:6px}.date-select select{min-width:96px!important;width:99px!important;max-width:99px!important}.date-select{width:99px!important}.date-select::after{right:12px!important}
+.table-row.is-current{box-shadow:none!important}.table-row{min-height:47px}.table-header .numeric{display:flex;justify-content:center}.table-header .sortbtn{justify-content:center}.table-header .cell:first-child .sortbtn{justify-content:flex-start}.numeric .metric-wrap{display:grid;grid-template-columns:62px 49px;gap:0;justify-content:center;align-items:center;white-space:nowrap}.metric-value{text-align:right}.metric-delta{text-align:left;min-width:40px}.metric-delta .change{margin-left:7px}.table-row .price-stack{display:flex;flex-direction:column;align-items:stretch;gap:1px}.price-current{display:flex;align-items:center;gap:3px;white-space:nowrap}.promo-slot{display:inline-flex;width:49px;min-width:49px;justify-content:flex-start}.promo-slot .pill{margin-right:1px}.price-normal{margin-top:0!important;margin-left:52px;white-space:nowrap}.actline,.actdate{white-space:nowrap}.table-header .cell:first-child{font-weight:700}.table-header .sortbtn[data-sort="default"]{white-space:nowrap}.small2{line-height:1.2}
+/* Three indicators and event badges: Deal lavender, Coupon rose, Prime warm orange. */
+.pill.prime,.tip-pill.prime,.i-tag.prime{background:#fff0e3!important;color:#b9783d!important}.tip-pill.deal{background:#f3ecfb;color:#8f59c7}.tip-pill.coupon{background:#fcebf3;color:#b95e8d}
+/* Restore original tiny core-change cards, no extra action icon or extended description. */
+.insight-card{padding:9px 11px;min-height:64px;gap:10px;border-radius:13px}.insight-card .i-img{flex:0 0 50px;width:50px;height:44px}.insight-card .i-img img{max-height:43px;max-width:48px}.insight-card .i-name{font-size:11.8px!important;white-space:normal;line-height:1.2;overflow:visible;max-width:none!important;padding-right:99px!important;overflow-wrap:break-word}.insight-card .i-summary{font-size:10.5px;line-height:1.3;margin-top:5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}.insight-card .i-tag{font-size:10px;top:10px;right:9px;max-width:100px;overflow:hidden;text-overflow:ellipsis}.insights-list{gap:7px}.insight-card .link-mini{display:none!important}.insight-card.selected{border-color:#e5d9ed;background:#fff}.insight-card:hover{border-color:#cbb1df}
+#hover-card{min-width:221px;max-width:244px;padding:10px 11px;border-radius:12px;backdrop-filter:blur(15px)}.hover-row{margin-top:7px}.hover-card-link{display:none!important}
+.chart-svg,.chart-svg .hover-target{cursor:default!important}
+@media(max-width:800px){.sitebar{padding:0 13px}.brandarea .logo-img{width:49px!important}.insight-card .i-name{padding-right:87px!important}}
+
+
+/* 高清主图上传：延续原有小巧淡紫样式，不改变主体排版 */
+.manager{width:min(740px,97vw)}
+.manager .manage-form{flex-wrap:wrap}
+.manager .manage-form #newEntry{flex:1 1 250px}
+.manager .manage-form .file-label{height:38px;display:inline-flex;align-items:center;padding:7px 10px}
+.manager .manage-actions{gap:5px;flex-shrink:0}
+.manager .manage-actions button{white-space:nowrap;padding:4px 7px}
+.manager .manage-row .manage-label{flex:1;min-width:75px}
+.manager .manage-row small{font-size:10px;white-space:nowrap}
+@media(max-width:570px){.manager .manage-row{flex-wrap:wrap}.manager .manage-actions{width:100%;justify-content:flex-end}}
+
+/* 最新终版细节：活动天数、固定列、统一指标色及半透明详情。 */
+:root{--price-series:#CF78A5;--sales-series:#8F59C7;--rank-series:#E98938;--deal:#8F59C7;--deal-bg:#F3ECFB}
+.pill.deal,.i-tag.deal,.tip-pill.deal{background:#F3ECFB!important;color:#8950BF!important}
+.pill.prime,.i-tag.prime,.tip-pill.prime{background:#FFF0E3!important;color:#B87836!important}
+.pill.coupon,.i-tag.coupon,.tip-pill.coupon{background:#E8F6EE!important;color:#248768!important}
+.price-current{display:grid!important;grid-template-columns:50px minmax(69px,max-content) minmax(59px,max-content);column-gap:3px;align-items:center;white-space:nowrap}
+.price-current .primary-num{justify-self:start;font-variant-numeric:tabular-nums;font-feature-settings:'tnum'}
+.price-current .change{margin-left:0}
+.price-normal{margin-left:53px!important;align-self:stretch}
+.promo-slot{width:50px;min-width:50px}
+.actline b{color:#D1853E!important;font-variant-numeric:tabular-nums}
+.table-row .cell:nth-child(3){padding-left:9px}
+.metric-wrap{grid-template-columns:62px 49px!important;justify-content:center;align-items:center;column-gap:3px}
+.metric-value,.metric-delta{font-variant-numeric:tabular-nums}
+.metric-delta .change.good-up{color:#D47743!important}
+.metric-delta .change.rank-rise{color:#8F59C7!important}
+.table-row .price-stack{gap:1px!important}
+#hover-card{pointer-events:none!important;width:246px;max-width:246px;padding:10px 12px;box-shadow:0 10px 25px #5d467021;background:rgba(255,255,255,.82)!important;backdrop-filter:blur(18px)}
+.hover-row{display:grid!important;grid-template-columns:7px 48px minmax(74px,1fr) 57px;column-gap:7px;align-items:center;min-height:25px;white-space:nowrap}
+.hover-row strong{margin-left:0!important;justify-self:end;text-align:right;font-variant-numeric:tabular-nums}
+.hover-row em{min-width:0!important;text-align:right;justify-self:end;font-variant-numeric:tabular-nums}
+.hover-row em.rank{color:#8F59C7!important}
+.hover-row em.up{color:#D47743!important}
+.hover-head .pill{white-space:nowrap}
+.chart-tip{background:rgba(255,255,255,.79)!important;backdrop-filter:blur(16px)}
+.chart-svg path[stroke]{vector-effect:non-scaling-stroke}
+.chart-svg .hover-target{cursor:default}
+.insight-card{min-height:66px}
+.insight-card .i-txt{min-width:0;flex:1}
+.insight-card .i-summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* 下方无论哪一种状态，价格、活动、数值与平日价必须保持同轴。 */
+@media(max-width:1150px){.table-grid{min-width:960px}}
+
+/* Distinct user-verified ordinary markdown, not a Deal */
+.pill.markdown,.i-tag.markdown,.tip-pill.markdown{background:#fceff5!important;color:#a96892!important;border-color:#efccdf!important}
+
+/* 2026-12-13: refinements without changing the approved WSY visual hierarchy. */
+.date-select select{min-width:83px!important;width:89px!important;max-width:94px!important;padding-right:23px!important;text-overflow:clip!important}
+.manager{width:min(720px,97vw)!important}
+.manage-form{display:grid!important;grid-template-columns:1.55fr 1fr 1fr 1fr!important;align-items:center!important;gap:8px!important}
+.manage-form #newEntry{grid-column:1/-1;min-width:0;width:100%!important;max-width:none!important}
+.manage-form #newBrand,.manage-form #newModel,.manage-form #newCapacity,.manage-form #newGroup{height:35px;border:1px solid #e6ddec;border-radius:8px;background:#fff;color:#41384a;font-size:12px;padding:6px 9px;min-width:0;max-width:none}
+.manage-form #newBrand{grid-column:1/2}.manage-form #newModel{grid-column:2/3}.manage-form #newCapacity{grid-column:3/4}.manage-form #newGroup{grid-column:4/5}
+.manage-form .file-label{justify-content:center;white-space:nowrap;min-width:0}
+.manage-form #newFileLabel{grid-column:1/3}.manage-form #newPhotoLabel{grid-column:3/4}.manage-form #addProduct{grid-column:4/5;min-width:0}
+#hover-card{min-width:198px!important;width:215px!important;max-width:215px!important;padding:9px 10px!important;pointer-events:none!important;cursor:default!important;background:rgba(255,255,255,.88)!important;backdrop-filter:blur(15px)!important}
+#hover-card .hover-row{margin-top:5px!important;gap:5px!important;font-size:10.3px!important}
+#hover-card .hover-head{font-size:11px!important;padding-bottom:5px!important}
+#hover-card .hover-row strong,#hover-card .hover-row em{font-size:10.8px!important}
+.insight-card,.product-text,.table-row,.spark-btn,.thumb-btn{cursor:default!important}
+.table-row .cell{cursor:default}
+.actline b{color:#da7b32!important}
+@media(max-width:460px){.manage-form{grid-template-columns:1fr 1fr!important}.manage-form #newBrand,.manage-form #newCapacity,.manage-form #newFileLabel{grid-column:1/2}.manage-form #newModel,.manage-form #newGroup,.manage-form #newPhotoLabel{grid-column:2/3}.manage-form #addProduct{grid-column:1/-1}}
+
+/* 90-day review: all independent Deal, Prime, Coupon records stay accessible. */
+.legend-row{position:relative;align-items:center;flex-wrap:wrap;gap:12px 23px}
+
+
+/* v4 — 统一数据基准的轻量说明，不改变既有最终版布局 */
+.chart-tip{width:204px;padding:9px 11px}.chart-tip .tip-row{gap:6px}.chart-tip .tip-row b{display:flex;align-items:center;gap:5px;white-space:nowrap}.chart-tip .tip-row b small{font-size:10px;font-weight:650;min-width:30px;text-align:right}.tip-basis{border-top:1px solid #eee8f1;padding-top:5px;margin-top:3px;color:#a398af;font-size:9px;white-space:nowrap}.compare-rise{color:#e15f65}.compare-fall{color:#2c9e83}.compare-equal{color:#aaa4b0}.hover-basis{font-size:9px;color:#aa9eb4;margin-top:8px;padding-top:5px;border-top:1px solid #eee8f1;text-align:right;white-space:nowrap}.hover-card{min-height:0!important}
+
+/* Price alignment restored to the user-approved original screenshot.
+   All rows share the same left edge for the first line and the normal-price line.
+   No blank promotional label slot is reserved on non-promotional rows. */
+.table-row .price-stack {display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:2px!important;width:100%;}
+.table-row .price-current {display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;gap:7px!important;white-space:nowrap!important;width:auto!important;}
+.table-row .price-current .promo-slot {display:contents!important;width:auto!important;min-width:0!important;}
+.table-row .price-current .promo-slot .pill{margin:0!important;flex:0 0 auto!important;}
+.table-row .price-current .primary-num {flex:0 0 auto!important;justify-self:auto!important;}
+.table-row .price-current .change{margin:0 0 0 1px!important;flex:0 0 auto!important;}
+.table-row .price-normal{margin:0!important;padding:0!important;align-self:flex-start!important;text-align:left!important;white-space:nowrap!important;}
+.table-row .price-stack,.table-row .price-current,.table-row .price-normal{font-variant-numeric:tabular-nums;}
+
+/* Compact, balanced six-column widths: remove the oversized gap after activity status. */
+.table-header,.table-row{grid-template-columns:minmax(220px,1.52fr) minmax(190px,1.02fr) minmax(160px,.88fr) minmax(105px,.85fr) minmax(105px,.80fr) minmax(132px,.84fr)!important;}
+
+/* 价格列与活动状态列：修正两列之间过大的空白，同时稳定四个数据列的对齐。 */
+.table-header,.table-row{
+ grid-template-columns:minmax(240px,25.7fr) minmax(170px,12.6fr) minmax(170px,13.4fr) minmax(135px,15.1fr) minmax(135px,15.2fr) minmax(145px,18fr)!important;
+}
+.table-grid{min-width:995px!important;}
+.table-row .cell:nth-child(2),.table-header .cell:nth-child(2){padding-right:6px!important;}
+.table-row .cell:nth-child(3),.table-header .cell:nth-child(3){padding-left:6px!important;}
+/* 为完整状态文字保留紧凑但不会折行的空间。 */
+.table-row .actline,.table-row .actdate{white-space:nowrap;}
+
+/* Activity dashboard refinements */
+.chart-selects .small-select::after,.chart-selects .small-select::before{display:none!important}
+.chart-selects .small-select select,.manage-form #newGroup{
+  appearance:none!important;
+  -webkit-appearance:none!important;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='m1 1 4 4 4-4' fill='none' stroke='%23888197' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")!important;
+  background-position:right 9px center!important;
+  background-repeat:no-repeat!important;
+  background-size:10px 6px!important;
+  padding-right:25px!important;
+}
+.chart-selects .date-select select{width:88px!important;min-width:88px!important;max-width:88px!important}
+.manage-form #newGroup{width:100%;box-sizing:border-box}
+.table-header,.table-row{
+  grid-template-columns:minmax(215px,1.42fr) minmax(180px,1.1fr) minmax(174px,1.05fr) repeat(2,minmax(103px,.78fr)) minmax(135px,.83fr)!important
+}
+.table-header .cell,.table-row .cell{padding-left:12px!important;padding-right:12px!important;text-align:left}
+.table-header .cell.numeric,.table-row .cell.numeric{text-align:center}
+.table-header .cell:nth-child(3),.table-row .cell:nth-child(3){padding-left:18px!important}
+.table-row .price-current{gap:5px!important}
+.change.price-rise{color:#ce5d60}
+.insight-card,.insight-card.selected,.insight-card:hover{background:#fff}
+.insight-card .i-heading{display:flex;min-width:0;align-items:center;justify-content:space-between;gap:7px}
+.insight-card .i-name{font-size:12px!important;white-space:nowrap;padding-right:0!important;overflow:hidden;text-overflow:ellipsis}
+.insight-card .i-tag{position:static;flex:0 0 auto;font-size:10px;max-width:none;border-radius:6px;padding:4px 7px}
+.insight-card .i-tag.deal{background:#fff0e1!important;color:#9c4d1a!important}
+.insight-card .i-tag.coupon{background:#fae7f0!important;color:#9f3763!important}
+.insight-card .i-tag.rank,.insight-card .i-tag.sales{background:#f2eafa;color:#7444a1}
+.insight-card .i-summary{font-size:11px;max-width:none;line-height:1.35}
+#hover-card{width:190px!important;min-width:0!important;max-width:calc(100vw - 16px)!important}
+#hover-card .hover-row{grid-template-columns:6px 57px 1fr 48px;gap:4px!important;min-height:19px}
+#hover-card .hover-row em .change{margin-left:0;font-size:inherit}
+#hover-card .hover-basis{margin-top:4px;padding-top:4px}
+#trendFloat{width:min(470px,calc(100vw - 16px));pointer-events:none}
+#trendFloat .float-close,#trendFloat .range-tabs,#trendFloat .floatseries input{display:none}
+#trendFloat .float-head{height:34px;padding:7px 13px;cursor:default}
+#trendFloat .float-chart{height:172px}
+#trendFloat .float-trend-body{padding:8px 11px 9px}
+/* Campaign summary and aligned metrics */
+.insights-panel{display:flex;flex-direction:column;padding-inline:13px}
+.insights-list{
+  display:flex;flex-direction:column;max-height:min(390px,58vh);min-height:0;
+  overflow-y:auto;overscroll-behavior-y:contain;scrollbar-width:thin;
+  scrollbar-color:#d5c8df transparent;padding:1px 3px 1px 1px
+}
+.insights-list>.insight-card{flex:0 0 auto}
+.insights-list:focus-visible{outline:2px solid #d5c8df;outline-offset:2px;border-radius:10px}
+.insight-card{min-height:71px;padding:10px 12px;gap:11px}
+.insight-card .i-img{flex-basis:57px;width:57px;height:48px}
+.insight-card .i-img img{max-width:55px;max-height:46px}
+.insight-card .i-name{font-size:12.6px!important}
+.insight-card .i-summary{margin-top:6px}
+.insight-card .i-tag.deal,.insight-card .i-tag.markdown,.insight-card .i-tag.coupon,.insight-card .i-tag.rank{
+  background:#f2eafa!important;color:#7444a1!important;border-color:transparent!important
+}
+.insight-card .i-tag.sales{background:#fce9ee!important;color:#b44660!important}
+.insight-card .i-tag.prime{background:#fff0e3!important;color:#a45c23!important}
+.table-header,.table-row{
+  grid-template-columns:minmax(215px,1.42fr) minmax(180px,1.1fr) minmax(165px,.98fr) repeat(2,minmax(103px,.78fr)) minmax(135px,.90fr)!important
+}
+.table-header .cell:nth-child(3),.table-row .cell:nth-child(3){padding-left:30px!important}
+.table-header .metric-cell,.table-row .metric-cell{padding-left:10px!important;text-align:left}
+.table-header .metric-cell .sortbtn{justify-content:flex-start}
+.metric-cell .metric-wrap{display:flex!important;justify-content:flex-start!important;align-items:baseline;column-gap:6px}
+.metric-cell .metric-value,.metric-cell .metric-delta{text-align:left;min-width:0}
+.metric-cell .metric-delta .change{margin-left:0}
+.chart-tip .tip-head{flex-wrap:wrap;justify-content:flex-start;column-gap:5px;row-gap:3px}
+.chart-tip .tip-date{margin-right:auto}
+.chart-tip .tip-pill{white-space:nowrap}
+.selected-product-card{position:relative;display:flex;align-items:center;gap:11px;border:1px solid #eae1f1;border-radius:11px;background:#fcf9fe;margin:0 0 7px;padding:8px 34px 8px 10px}
+.selected-product-card[hidden]{display:none}
+.selected-photo{width:58px;height:44px;flex:0 0 58px;display:grid;place-items:center;overflow:hidden;border:0;padding:0;background:none;border-radius:6px}
+.selected-photo img{display:block;width:56px;height:42px;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
+.selected-brand{align-self:start;justify-self:start;border:0;background:none;padding:0;text-align:left;font:inherit;font-size:13px;font-weight:750;color:inherit;white-space:nowrap}
+.selected-brand:hover,.selected-brand:focus-visible{color:#7444a1}
+#photoPreview{position:fixed;z-index:29;width:min(264px,calc(100vw - 16px));height:min(204px,calc(100vh - 16px));padding:9px;display:grid;place-items:center;border:1px solid #e7deed;border-radius:12px;background:#fff;box-shadow:0 8px 25px #38274624;pointer-events:none;overflow:hidden}
+#photoPreview[hidden]{display:none}
+#photoPreview img{display:block;width:100%;height:100%;object-fit:contain;min-width:0;min-height:0}
+.selected-activity{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.selected-identity{display:grid;gap:4px;margin-right:auto;min-width:0}
+.selected-identity strong{font-size:13px;white-space:nowrap}
+.selected-identity .i-tag{position:static;justify-self:start;padding:3px 6px;font-size:10px}
+.selected-values{display:flex;align-items:center;gap:12px}
+.selected-metric{font-size:11px;white-space:nowrap}
+.selected-metric span:first-child{color:#81758f;margin-right:4px}
+.selected-metric b{font-size:12px}
+.selected-metric .compare-delta,.selected-metric .compare-equal{margin-left:4px}
+.selected-close{position:absolute;right:9px;top:5px;background:none;border:0;font-size:17px;line-height:1.2;color:#8d8295;padding:3px}
+@media(max-width:680px){.selected-product-card{flex-wrap:wrap;gap:7px}.selected-values{flex-basis:100%;flex-wrap:wrap;padding-left:2px}.selected-photo{height:37px}}
+/* Shared promotion palette */
+:root{
+  --campaign-deal-bg:#f2eafa;--campaign-deal-line:#ab82d7;--campaign-deal-ink:#7444a1;
+  --campaign-prime-bg:#fff0e3;--campaign-prime-line:#dfa574;--campaign-prime-ink:#a45c23;
+  --campaign-coupon-bg:#e9f7f0;--campaign-coupon-line:#8cccb3;--campaign-coupon-ink:#238768;
+  --campaign-markdown-bg:#fce9f2;--campaign-markdown-line:#dc97b9;--campaign-markdown-ink:#b24e7c;
+  --sales-up-bg:#fce9f2;--sales-up-ink:#b44670;
+}
+:is(.pill,.tip-pill,.i-tag).deal,.insight-card .i-tag.deal{
+  background:var(--campaign-deal-bg)!important;color:var(--campaign-deal-ink)!important
+}
+:is(.pill,.tip-pill,.i-tag).prime,.insight-card .i-tag.prime{
+  background:var(--campaign-prime-bg)!important;color:var(--campaign-prime-ink)!important
+}
+:is(.pill,.tip-pill,.i-tag).coupon,.insight-card .i-tag.coupon{
+  background:var(--campaign-coupon-bg)!important;color:var(--campaign-coupon-ink)!important
+}
+:is(.pill,.tip-pill,.i-tag).markdown,.insight-card .i-tag.markdown{
+  background:var(--campaign-markdown-bg)!important;color:var(--campaign-markdown-ink)!important
+}
+.insight-card .i-tag.sales{background:var(--sales-up-bg)!important;color:var(--sales-up-ink)!important}
+.metric-delta .change.good-up,.compare-rise.compare-sales{color:var(--sales-up-ink)!important}
+.compare-rise.compare-rank{color:var(--campaign-deal-ink)!important}
+.actline[data-campaign-tone=deal] b{color:var(--campaign-deal-ink)!important}
+.actline[data-campaign-tone=prime] b{color:var(--campaign-prime-ink)!important}
+.actline[data-campaign-tone=coupon] b{color:var(--campaign-coupon-ink)!important}
+.actline[data-campaign-tone=markdown] b{color:var(--campaign-markdown-ink)!important}
+.legend-row>span,.floatseries label{display:inline-flex;align-items:center;gap:6px}
+.line-sample{width:14px;height:2px;flex:0 0 14px;border-radius:999px}
+.line-sample.legend-price{background:#cf78a5}
+.line-sample.legend-bsr{background:#e98938}
+.line-sample.legend-sales{background:repeating-linear-gradient(90deg,#8f59c7 0 6px,transparent 6px 9px)}
+.spark-btn svg polyline[data-metric="sales"]{stroke-dasharray:3 2}
+.chart-holder{height:calc(300px + var(--activity-label-height,0px))}
+.float-chart{height:calc(172px + var(--activity-label-height,0px))}
+@media(max-width:680px){.chart-holder{height:calc(260px + var(--activity-label-height,0px))}}
+.legend-row>button{display:inline-flex;align-items:center;gap:6px;border:1px solid transparent;border-radius:6px;padding:3px 6px;background:transparent;color:#64596e;font:inherit;cursor:pointer}.legend-row>button:hover,.legend-row>button[aria-pressed="true"]{border-color:#e9deee;background:#f5eef8;color:#5c356f}.tip-row[hidden]{display:none}.metric-tick{font-variant-numeric:tabular-nums}
+.i-summary .summary-change{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:650;margin-left:2px}
+.i-summary .summary-change.up{color:var(--sales-up-ink)}
+.i-summary .summary-change.down{color:#258565}
+.table-row .activity-cell{display:flex;flex-direction:column;align-self:stretch;justify-content:center}
+.table-row .price-current .change:is(.good-price,.price-rise){font-weight:650}
+.table-row .activity-cell .actline,.table-row .activity-ongoing{font-weight:650}
+.table-row .metric-cell .metric-delta .change:not(.same){font-weight:650}
+.chart-tip .tip-campaign-end{font-size:10px;color:#786f85;white-space:nowrap}
+.table-row .asin-note{font-size:11px;color:#776b80;opacity:1}
+.product-search{position:relative}
+.table-selwrap.product-search::after{display:none}
+.product-search [hidden]{display:none!important}
+.product-search-toggle{position:relative;min-width:120px;max-width:100%;height:32px;padding:0 26px 0 10px;border:1px solid #e5dae9;border-radius:8px;background:#fff;color:#423450;text-align:left;font:inherit;font-size:12px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.product-search-toggle::after{content:"";position:absolute;right:11px;top:11px;width:6px;height:6px;border:solid #8b7899;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.product-search-panel{position:absolute;top:calc(100% + 5px);right:0;z-index:18;width:min(245px,80vw);padding:7px;border:1px solid #ded2e7;border-radius:10px;background:#fff;box-shadow:0 8px 22px #32194227}
+.table-selwrap.product-search .product-search-panel{right:auto;left:0}
+.product-search-panel input{width:100%;box-sizing:border-box;padding:7px 8px;border:1px solid #e7dcec;border-radius:6px;font:inherit;font-size:12px}
+.product-search-results{max-height:218px;overflow-y:auto;display:grid;gap:2px;padding:4px 0 0;font-size:12px;color:#6c5b76}
+.product-search-results button{border:0;border-radius:5px;background:transparent;color:#423450;padding:6px 8px;text-align:left;font:inherit;cursor:pointer}
+.product-search-results small{display:block;margin-top:1px;color:#776b80;font-size:11px}
+.product-search-group{margin:3px 0;padding:5px 8px;color:#64536f;font-size:11px;font-weight:650;background:#f5f0f8;border-radius:4px}
+.product-search-results button:hover,.product-search-results button:focus-visible,.product-search-results button[aria-pressed="true"]{background:#f1e8f7}
+.table-row .price-current .change.good-price,.table-row .metric-delta .change.bad,.compare-fall.compare-sales{color:#258565}
+.table-row .metric-delta .change.rank-down,.table-row .metric-delta .change.same,.compare-fall.compare-rank,.compare-equal{color:#626873}
+.product-search-panel{width:min(260px,82vw);padding:6px;background:rgba(255,252,255,.88);backdrop-filter:blur(8px);box-shadow:0 7px 20px #32194220}
+.product-search-panel input{padding:4px 7px;font-size:11px;border-radius:5px}
+.product-search-panel input:focus-visible{outline:1px solid #a477bf;outline-offset:0}
+.product-search-results{display:grid;gap:3px;max-height:min(385px,63vh);padding:3px 0 0}
+.product-search-section{display:grid;grid-template-columns:50px minmax(0,1fr);min-width:0}
+.product-search-group{align-self:stretch;margin:0;padding:4px 3px;border-radius:0;border-right:1px solid #8b6ba32b;background:transparent;font-size:10.5px;font-weight:650}
+.product-search-group.has-selection{color:#7c3fa3}
+.product-search-list{display:grid;gap:0;align-content:start;max-height:clamp(52px,13vh,116px);overflow:auto;scrollbar-width:thin;padding:0 2px 0 4px}
+.product-search-results button{position:relative;min-width:0;margin:0;padding:3px 19px 3px 5px;font-size:11px;line-height:1.3;border-radius:4px}
+.product-search-results small{margin-top:0;font-size:9px}
+.product-search-results button[aria-pressed='true']{background:transparent;color:#713894;font-weight:650}
+.product-search-results button[aria-pressed='true']::after{content:'✓';position:absolute;right:5px;top:3px;color:#8346a8}
+.product-search-results button:hover,.product-search-results button:focus-visible{background:#f1e8f7aa}
+.product-search.product-search-up .product-search-panel{top:auto;bottom:calc(100% + 5px)}
+</style><link rel="stylesheet" href="update-0513.css"></head><body>
+<header class="sitebar"><div class="brandarea"><img alt="WSY" class="logo-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFsAAAAxCAIAAAA6O0LyAAATUElEQVR4nO1aWWydx3U+M/9y930l7+XlLpISRUqiKMlSLdmSbEeJnaRNkCZ12sJ5aAoUCNCntkDQPhToY9GieSucIC3QJs1iZ4G32JYtWZS1ixIlbuLldlfenXf/lzl9uAsXkRSZQnEeeh4I8ueZmXO+mbPMOUMQEf6f1hH/WQuwLTHGkCEAUEoJJb+zdX/vEJErBUWuooq5RHY1WVJBa3PbDBY9ocALvMYg0qeMzu8RInKlWM2vJOev5eLL5by0spxPRhSZOYwOv87oQCJa3Ob2wRa332ZxGZ+eGOT3wY+ospKNx1dmrqcXxgSxZLC6kJhKJVIuA2MmRTGWi5rI3Gq5jIzR7sPtI+f73QG7Ri8+DWE+e0QUSQnNRO9/cCk9f8vpE3tGD7X0HTG6Oyi3pnClWJoauxeejc/fWyqVOEer+9w3T3YMtj4NeT5jq2Eqi82nxt68H5sv2t0HAiMDHaNDGsNmo9Aa9ENnR/39ca2mMHVtIr9SKKT7AZ4KIvRpTLp7ymdKY78YX55eAaIPDB7sOnL4cThqRDnO2dY6+NyRjn7BZAzyfOEpifRZIiJXlQdX5oITEQR0+m09RwJ6i3bnIQ5/x/7Tp/xdglZbfkpSfZZWUylWZ24uITJA4vRZW7qchDwhsvIanSvQU+nzG4zcU5KqjkilJEXnklDzsg1XiwBA1v4EAF7kXG02nVHT/CJLyspiplqUNvBtJEQglHg67AaLrvmRqWzq0/lEKAtIAJAXOUGz9fZUytLKQlKplilVKFXkQqSQLvD6BU408QJliHKVyZKqKpQKek9PL89vmKdakuKL6WpJQthWRr1Z6/RbtXpxDRECUFwtT19bSIVzNR0AEAggIGWEAVBKuoZ9fcc7ALbYxlvvTybDGVQRGpASrE+jN+t6RwOtXa5N+6/ILBHKybIMgJTQHQ4HASCEJEOZ2+/d0Ah5UcjwNKVfiBjvj+mNHK8liKSQrXaf+TbZKnsjhFCOAIUP/vNaMVcmAKyuHAAAFbi+o+2Hnt/XFKAefRGBqaois3sXZ6/+8p6qqEjqeCICZfD1715w+iwcTwndLD1TmSyp//1PbyeXs4ANNAEAgBO4o5/b/8yXhjiOEkrWg5IK517/7puKrAAAQXr0pYEX/uzEhnmxDj4iIGOlfOXmew9u/eYuqBmtmNdpVrWaVZ2uojegyWoY/OLfGF1dAIRyj1kTAmMMAWZvL735bxfLRamJVGuX8+w3RgMDXl7gmnrRxr+B4zmNTug7Fug92kY4UhOphhYSbOlyCBqecltsJuWoRidc+NZJXsMzQEYYo8gIMsCBE52nv3pEEGsDN4xERFVmwAgiIOAWaVFz0whQjhqt+hNfGDr64ki1as8VvKlcWyobSKU9yZjW2PK8ydNDOX4LOACAAOUox9H+0Y6+kQBHgBDkKHja7RdeO9lzuE3UCuv12hxrDDZ9W7/HaNMhIiCu2c+TyNZq6R1pa5pNfTB5bChu+KV+Emvr4FZs60hr0Bx9cWDkxQOA2mrZnM97Mjl/KhfI5Y21O+EuCBGRIBpshvOvHm8b8D7OsRkRjqPugN1iN1JGCCNEJYQRwrBaknZeStQIJruxuez2fnadtgTrvAjlfLWYXxdQt9kCg0U3cm6g93CAEMpUoVqxrBZa7n+aSoZSTZUbC2yWQK5WVCULVOI1XFufp/dI25ZLbJGPuAN2f79X0AmIyIAxYAzx1ntT26tYp5ZOB+UpMmzYG5SL1WJ2Y+JA6tryGs5sMwIjBAkALk5Gp68vMpU9cRWTw9Ax6DM5DCowFRgyLhlVrv764RrHNkElHVqoJMdspvm+YePnv3Vqu/m3ztCGn+v1djkZMAbIABnBicuPVOUJ4nYO+QSeRwBEggyQ4dLD6MTY3JbMBouu+5C/qUGlIEXnkqup4tZTr1NQoxOGzvR0HGjhaN3ZMSR3P55dnooBABAChABugYmUnbGaok53dPCUz2jTb6fF1ojozVqL08DxXF0cRLkix+aT281SI17gKEcJkkZeQypFORNbrZbkx5k5ntq9Zo7nahYmK/LidHT2znI5X9li6o1GpNGJXcN+i9MMjNQdCGNvvX6ltDaWbBqTT0bjU+/bnNzA8eH+PzizgxbbZvG+XrferK17SIBKWVqciO4wUV0QUo8aWHMQDJLhbCqS3cCEAACEkkC/1+o2AQAgIoNUJHv9nYnxS7Olx0F5zDP0jXbsO9ou6gQAJIAEMJcqhqbjDTk2TzB56WJ0blVj7uk7/cc7q7AtInavWW/UNoIwKkwNz60Us6Ud5qqWZFlS6xjWsxwsZEu5VIGtjwUEAIAQ4vBZj5zr0+gFRCAAvMiXViv3Ls1OXZvPrKyyTeEDN+jJC1z3sN/sNDaMBCqF8vjHM+VCpcneDOhLk6GH18OJpNXWeU7v6PotEbG4Ta42G+UpIhJGUMXYYqqQ2+l+NXtrSZZUT7u9DgYCIBSypfhCqlKsPs4vaPjBZ3uOfe6AzWOyey0tnY62fW5e5G6+N/mb//h05uZCpdQYtdkIgBDS0u3s2O8VNRzWSGXBe8tT1xcaDFBLMSol6cHVYDSi40xDzs79O8OxEyI6o8Zo1VOONnJ6Ui3JE58Et+Mv5SuTnwYZU4ef6xOE5s0CqyU5lyhI5S1cSW2VkRcHzr16rGOwhanM6bfxPLeynJq+sfDRj2++/fqVdDy/3YoGs270pQM6q655lqol6ca7D+buhdaz5dPFSDBdLnCHXzxlcti2m61JO1UDDp7u0Zt0iPW0RpHU0HScsa0jTiFTigSTLp9t30igtctVP7YIiBCciGznlQkhWoOGELI0FeN4bjVRSC5nUEFETCynH14N/uxf33/nB2PR+ZQiq7DOEGrk8tue/9pRUSciAkNQFFxZzkxfX5Aqaxtw96OpyFyi/1hn13Ab5Z5c/diJw+o2CRqOIEUAYIAM85ni7M3FLZmnri2Ui9WX//K0Ri9qjGIj3QUAKGZL0W0MhzFcWU7ffPfhaqLgbrNzAlcpSQwBGAEEJqux2fidDybf/N6Hn/z8zvJ0HHHDfhBKeg63tQ+0MACGAASlirI4GYsE6xswfz88eyfkDjhOf+Ww3qx7XIC9IQIAL3/7tM6oAQQkDAiW89W5u+GtEbm+IGp5u9skavjRC/spX7P7monD3Q9nonNbHBOmssRSZnkyygucy28z2Q1ACAIwQBUBERVGKmUlvpi58svxn/7zex/9+NamY6I3aTsOtNR8BiIwhvHl1PhH03JVBoC58VBiKR3o89g9ll22NZ6AiN1rolx9IkSiKiwdzydCmU1sCxORYr584uWDol4klBjNespRBNaUvlyopGKrsqRsGphPF8cvTsmyygihHH3uayOfe+1kS6eDchQR1Ub2icjkspxJFC+/cecHf/+L2TvLqqLWZiCEPPPFQ+6Ag9QXQ1VSk6FMMpybvrU4eWPB4bMefLZXZ3pCdW63iFCe9o22N9IMxhjLJfMrixsQYSq79tYEz3O+Hnfti9GuP/nKMGAdSoLIZHXmxkJ+Y0qKCMVseWEyioC+bmfHYAvl6JHz/V/963N/9J2zFqeR0Fo1o44sAWCKuvQg/Pb3Lz+6s9wMz5SSF755DAkSRILAEIIPopfeuLM0GcslC/3HOh0tlicV53aPCKVtfV5KmypAabUanl1Z7xQejgXji2mzw9DS6ax90eiEzqFWjiMEkSASQjiB4zjKVKZIaqVYLebKpXwll8i/98OrtSTQ4jLavZbacEerdfBU92v/+KW+kQ5eFGt3/AYwCADpcPaN7118dGcZG1WEvpF2vcWgImm4Gbz/yezlN277elwHTnStL/r9XxEBAIvbaLDq63ggShV5ZTldzNUTIaayYr6iyErnQR8nrM2m04stHQ4A4EXO6bN2Dfnd7fbQTPzuxenLP7/77g/Hxn4xHhwPFbNFAORFXqPfLLTNbfrG37504vODvSMBXuBqqjMkDIEhSGUpNBMrra5lt6/+3QWOI80Yx1S0OIyjLx3wdjh2DwfspvLs7XA4Ws3Z5CrUk1GajOQWHkQcrRYAKOUry1MxqaIcfLa3cQ8CADBYdB2Dvlyq2D7Y6g7YiplyJJgIzcRFnTByfn9rr1Or19z5cKq4WkEEb4ejf7R9y9Vf+NMT2ZXVi4Zb07cWi9lyY19AktTbH07797m7hwMcTwFA1PB6s2Y13cwh0dVmd/lse+2i7yI+c9QTsBMktdQcCStkipFgohbzV5YyiXA2MOAVtRvA5XjO0Wo5dLavb7R9+sbi/SuPpKoS2N9y9tXj3Yf8epOOMUxHclJFJoSYrDq7x7ydAFa3+cJrp469NKg1iOsKe5BZySfCuaaLFUROb9TV65DNmtzeu+a76tccPj+ACHVPiYAIK0uZaDABAFPX56WyfOpLQ/qNzpwTOHurpVqSLv/sTi5ZGDq9b/BUz8LDyKe/uidVZQCQynIqmkMAUSvYPGZO2KnboDWII+f7B092i1qhUcdFAJy/H26WsggllCcE2A5dgd3QrhCxuU3ugK1moLWDkomtxpcyS5OxWDDpbbeb7Mb1ZVRETMdyl3565+ZvJvPp0tCzvRa38d6lmeXJ2NS1YKUoAUApX114GGUMNAaNt9MpiE+wX5PdMHiqx+Iw1UoiNWfxaHy5slbca5Tuak0EYLWq+1NBBABOfXl4faVQrsjx+eS9SzPZlbw7YNcZxOb5ZAyjc8mLP7oxc3tR1AnDZ/Z5OhwTlx+FpmOqosoVefbOEmMYX0xWihUgRGfSNgLtjoJS4mm3dx9qW5cNo1RVmhXWWske6zcHhvXAtOfzsltE2vZ5RJFvVM2ZoigLE5HFyRiv4Vt7XKJurY+fCmc/+p+bk9fmCUF/r/vg6Z5EKJ0MpWvXYVlS7n4wlU8Xx351DxAoR+xes7vdvhsZjFa9p70ZONjGGz8gA0VR64g0fvwWBrRbRLRGzYHjXY1TCQwwlypk46sanWCyG2reHgAAIb6QCt4PI6LNax1+bp/TZ9WbtGsMALGlVCqSjczGAZBy1GTT6wx7yBfq/SUEANg30r6WazS8XMOxrrtZ7YV2iwgvcPbWxtUA620hprCh070u/9oVGxE//NENWVIRiVYnWpwmXuBau1xWtxkb+siS8ut/v1zLQ60u4zOvDO1FYGzAgYjYM9ymbb6rQQC2BgduuhTumnaLCKGk82Cr1WGGZtRB4u/zBva3rO/XIkAqlgMASpEX+drRaO12nf/m8ZZuV+0cU4RUNMuAIIIgchanabfCNjpIiMiQUJ5qjWvP0hRZLZerKta6BzVwdg3DOto1IoSYHUatXiA1NBARsG3A62ixbsXOEFFlau3qwQmcr9fT1usVNCLU83ECgBqT5tgXDu7+xhFdTN79eLpxTLB7qK29v4VvBClZkov5CiKy+jn5rbzInt6PaPTiwIku1ljI4jS4fBZB3JxH1ERBRFQYNAIBL3AnXjnYPthKOYoAgAwAOIFv69uiq7YdSWW5mCsxRMaAF7hAn9ewruTBGMqSDMAAVCCIgOwJnbStaQ+ICBq++3AbpRQAEMHmsbj8tk2ZFQHQGjQABBFkWakUpWZD1+61fPmvnvd0uzgChCEwVs6W3vnBlUppjWcHKuTKD68FE+E0IAIh575+/Nk/PLI+LWT1B7C1VIUhoiKrirxnZ7K3N0ZavejvdTNGOJ63ukyPV6UIIV/5zlle5AAwvpga+/V4LrH2PMpo1b32D690HvQbzDqCoCjq7O3ln//LB7lkYWdQmMpCs/Hr70wokkIouPxWX49LoxNq/1UVVsqXFx5E6qei3gpQZ24HH1x7VFwt76ZV2KS9IWJ2GEcvHOA4YrTpOg/66t2W9UTA0+7YN9IBQBHJ/ET4+jsPKsW1nrGoE1/+i9Mv/vlJV5sNCFFk9dH90Ec/uZmO5bZblDEMPVr55M27hdUyAnEH7C/8yYmug34AyCXz4eDK9K35t3945Vevf9z0u4jIEFSV3b8y++FPrs+MLy7PxmqV2ifS3l5dEQpGq87eam3pcHQN+bbksbiMZ79+rFKSosFkKV96cPWRzWseONapN2lqhV97i8XutXg6HR/81/XwXEIqS/cuzSqSeuarIzaPmd9ohuViNR3NvfX9y8GJsNGi8/W4Dj/Xf+CZnhrb4lR07kFIKlaL+cr+492Nlm/NkdXLmolwupArUkpe/tYZXti2ubmm417fsxZz5XuXZ7V68fDZ/h3YCrny7fcn58ZDK8sZvVnbM+zvP9bh7/WsD9VSRb778Uw2vpoMZ8vFauegb/hMr61REJUqciqavT82F5qJzo6H/D3u7iH/qZcPmeyGPQm8V9ozIqrKyvkK5aj+SZXLallOhjLLM/EHV+fCcwlfl6v3cJvTb9t3pJ1fF6EUWc0m8oVMCRFtHrPFYSSUTF6biy2mgxOh6VuLLr91//HuwWe6rW6zxfEU33/X6Km/eVZlNbqQWpqORR6tJJbTWoPo6/UCYOegz9lqbXBhTZJwMBFbSCDDhYeRfKZkdZs69rd62529h9o31V+eHv2OXoEjYjaRT0WyUllenIwWMiVvp8viNGDtWQ1BBIKIyUg2Fc1yAtcx0Ko3aW1uU0un63cg3nr6X9bAS2/tKQ1hAAAAAElFTkSuQmCC"/><span class="brand-name">竞品监控</span></div><div class="metaarea"><div class="wsy-settings-wrap"><button type="button" class="config wsy-settings-btn" id="settingsToggle" aria-expanded="false" aria-haspopup="menu">设置</button><div class="wsy-settings-menu" id="settingsMenu" role="menu" hidden><button type="button" role="menuitem" id="manageOpen">管理竞品</button><button type="button" role="menuitem" data-wsy-data>数据管理</button><button type="button" role="menuitem" id="todayChanges">今日调整</button></div></div></div></header>
+<main class="shell"><div class="overview">
+<section class="panel chart-panel" id="mainTrendPanel"><div class="chart-top"><div class="tabs" id="tabs"><button class="tab is-active" data-group="全部">全部</button><button class="tab" data-group="大容量">大容量</button><button class="tab" data-group="小容量">小容量</button><button class="tab" data-group="双层">双层</button><button class="tab" data-group="本品">本品</button></div><div class="chart-selects"><div class="small-select"><select aria-label="选择竞品" id="productPick"></select></div><label class="small-select date-select"><select aria-label="选择趋势周期" id="periodPick"><option value="7">近7天</option><option value="14">近14天</option><option selected="" value="30">近30天</option></select></label></div></div><div class="legend-row" aria-label="点击单独查看一个趋势指标"><button type="button" data-main-metric="price" aria-pressed="false"><span class="line-sample legend-price" aria-hidden="true"></span>价格 ($)</button><button type="button" data-main-metric="sales" aria-pressed="false"><span class="line-sample legend-sales" aria-hidden="true"></span>日销 (件)</button><button type="button" data-main-metric="bsr" aria-pressed="false"><span class="line-sample legend-bsr" aria-hidden="true"></span>BSR 排名</button></div><div id="selectedProductCard" class="selected-product-card" aria-live="polite" hidden></div><div class="chart-holder" id="mainChartWrap"><svg aria-label="所选竞品的真实价格、日销量和BSR曲线" class="chart-svg" id="mainChart" role="img" viewbox="0 0 880 295"></svg><div class="chart-tip" id="mainTip"></div></div></section>
+<aside class="panel insights-panel"><div class="insights-head"><h2>今日异动提醒</h2><span class="insights-date" id="insightsDate">12 月 13 日</span></div><div class="insights-list" id="insightsList" role="region" aria-label="今日异动提醒列表" tabindex="0"></div></aside></div>
+<section class="panel table-panel"><div class="table-head"><div class="table-titlebar"><h2>竞品销售明细</h2><div class="table-filter"><div class="tabs table-tabs" id="lowerTabs"><button class="tab is-active" data-group="全部">全部</button><button class="tab" data-group="大容量">大容量</button><button class="tab" data-group="小容量">小容量</button><button class="tab" data-group="双层">双层</button><button class="tab" data-group="本品">本品</button></div><div class="table-selwrap"><select aria-label="筛选下方竞品" class="table-select" id="tablePick"></select></div></div></div><span class="table-note">活动期日销/排名较活动前非活动日均值 · 平日较前7日均值 · 价格较平日价</span></div><div class="table-scroll" id="tableScroll"><div class="table-grid"><div class="table-header"><div class="cell"><button class="sortbtn" data-sort="default" type="button" title="恢复默认排序：进行中按开始日从新到旧，其余按BSR升序">竞品品牌 <span class="sort-arrow">↕</span></button></div><div class="cell"><button class="sortbtn" data-sort="price" type="button">当前价格 <span class="sort-arrow">↕</span></button></div><div class="cell"><button class="sortbtn" data-sort="activity" type="button">活动状态 <span class="sort-arrow">↕</span></button></div><div class="cell metric-cell"><button class="sortbtn" data-sort="sales" type="button">日销量 <span class="sort-arrow">↕</span></button></div><div class="cell metric-cell"><button class="sortbtn" data-sort="bsr" type="button">BSR 排名 <span class="sort-arrow">↕</span></button></div><div class="cell numeric">近 30 天趋势</div><div class="cell wsy-action-head">操作</div></div><div id="tableBody"></div></div></div></section></main>
+<div id="hover-card" role="tooltip"></div>
+<div aria-label="展开趋势图" class="floatbox" id="trendFloat" role="tooltip" aria-hidden="true"><div class="float-head drag-handle"><h3 id="trendHeading"></h3><button aria-label="关闭" class="float-close" data-close="trendFloat" type="button">×</button></div><div class="float-trend-body"><div class="floatseries"><label><input checked="" data-series="price" type="checkbox"/><span class="line-sample legend-price" aria-hidden="true"></span>价格 ($)</label><label><input checked="" data-series="sales" type="checkbox"/><span class="line-sample legend-sales" aria-hidden="true"></span>日销 (件)</label><label><input checked="" data-series="bsr" type="checkbox"/><span class="line-sample legend-bsr" aria-hidden="true"></span>BSR 排名</label></div><div class="float-chart" id="detailChartWrap"><svg class="chart-svg" id="detailChart" viewbox="0 0 565 210"></svg><div class="chart-tip floating-tip" id="detailTip"></div></div><div class="range-tabs" id="rangeTabs"><button data-range="7">7天</button><button data-range="14">14天</button><button class="sel" data-range="30">30天</button></div></div></div>
+<div id="photoPreview" role="tooltip" aria-label="主图预览" hidden></div>
+<div class="manager-mask" id="managerMask"><div aria-label="管理竞品" aria-modal="true" class="manager" role="dialog"><div class="manager-header"><h3>管理竞品</h3><button aria-label="关闭" class="float-close" id="manageClose">×</button></div><div class="manager-note">输入 ASIN 或完整 Amazon 商品链接即可添加；可同时上传这款商品的历史Excel。看板默认显示近30天，同一 ASIN 的重复日期以新上传字段覆盖。</div><div class="manager-note"><button type="button" id="pickProductFolder">上传竞品资料文件夹</button> <span>放入竞品信息表、日趋势表和高清主图（多款按 ASIN 命名，单款可自动配对）。</span><input type="file" id="productFolder" webkitdirectory multiple hidden></div><div class="manage-form"><input aria-label="新增竞品ASIN或链接" id="newEntry" placeholder="ASIN 或 Amazon 商品链接"/><input id="newBrand" aria-label="品牌名" placeholder="品牌名（手动填写）" maxlength="80"/><input id="newModel" aria-label="型号（选填）" placeholder="型号（选填）" maxlength="60"/><input id="newCapacity" aria-label="容量" placeholder="容量，例如100L" maxlength="24"/><select id="newGroup" aria-label="推车分类"><option value="">选择分类</option><option value="大容量">大容量</option><option value="小容量">小容量</option><option value="双层">双层</option></select><label class="file-label" for="newUpload" id="newFileLabel">上传历史数据表</label><input accept=".xlsx,.xls" class="hidden-input" id="newUpload" type="file"/><label class="file-label" for="newPhotoUpload" id="newPhotoLabel" title="上传此ASIN的高清主图">上传高清主图</label><input accept="image/png,image/jpeg,image/webp,image/avif" class="hidden-input" id="newPhotoUpload" type="file"/><button class="btn primary" id="addProduct" type="button">＋ 新增</button></div><div class="manager-status" id="manageStatus"></div><div class="tabs manage-tabs" id="manageTabs" role="tablist" aria-label="按分类筛选竞品"></div><div class="manage-list" id="manageList"></div><input accept=".xlsx,.xls" class="hidden-input" id="rowUpload" type="file"/><input accept="image/png,image/jpeg,image/webp,image/avif" class="hidden-input" id="rowPhotoUpload" type="file"/><div class="status-note">主图与移除记录本地保存并随全量备份导出；品牌含 Originsure 自动同步归入「本品」。</div></div></div><script src="dashboard-script-1.js"></script><script src="own-products.js"></script><script src="dashboard-script-2.js"></script><script src="product-folder.js"></script><script src="dashboard-script-3.js"></script><script src="dashboard-data.js"></script><script src="report-rules-048.js"></script>
+<script src="monitoring-model.js"></script>
+<script src="campaign-engine.js"></script>
+<script src="dashboard-edit.js"></script>
+<script src="archive-db.js"></script>
+<script src="archive-panel.js"></script>
+<script src="dashboard-sync.js"></script><script src="today-log.js"></script>
+</body></html>
