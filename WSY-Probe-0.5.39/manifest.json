@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "WSY 竞品监控",
+  "version": "0.5.39",
+  "minimum_chrome_version": "132",
+  "permissions": [
+    "scripting",
+    "storage",
+    "unlimitedStorage",
+    "offscreen",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://www.amazon.com/*",
+    "https://mcp.sorftime.com/*"
+  ],
+  "action": {
+    "default_title": "打开 WSY 竞品监控"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+  },
+  "background": {
+    "service_worker": "start.js"
+  }
+}
